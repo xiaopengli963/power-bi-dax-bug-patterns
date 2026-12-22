@@ -1,0 +1,13 @@
+OrderID,Region,ActualRevenue
+1001,North,12000
+1002,North,14000
+1003,North,10000
+1004,South,6000
+1005,South,7000
+1006,South,5000
+1007,East,15000
+1008,East,18000
+1009,East,12000
+1010,West,7000
+1011,West,6000
+1012,West,6000
